@@ -1,0 +1,73 @@
+*{
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+
+.container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+.sub-container{
+  margin-top: 50px;
+  border: 1px solid black;
+  border-radius: 5px;
+  padding: 10px;
+ 
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  
+  background-color: rgba(34, 32, 32, 0.959);
+  color: white;
+}
+.sub-container .password-copy-btn{
+  display: flex;
+  justify-content: space-between;
+}
+.sub-container .character-range input{
+  width: 100%;
+}
+.character-range .character-lgth{
+  display: flex;
+  justify-content: space-between;
+  
+}
+.checkbox-container{
+  display: grid;
+  grid-template-columns:auto auto;
+  gap: 20px;
+}
+.container-btn{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.container-btn .password-status{
+  display: flex;
+ 
+  justify-content: space-between;
+}
+.container-btn button ,#copy{
+  background-color: rgb(3, 150, 150);
+  color: white;
+  padding: 5px;
+  border: none;
+  border-radius:5px;
+  cursor: pointer;
+  font-weight: 800;
+}
+.container-btn button:hover{
+  background-color: rgb(2, 87, 87);
+  color: white;
+  padding: 6px;
+  transition: all 0.5s;
+  
+  
+}
+.checkbox-items{
+  display: flex;
+  gap: 10px;
+}
